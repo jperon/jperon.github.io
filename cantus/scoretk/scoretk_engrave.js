@@ -307,6 +307,10 @@ let wasm_bindgen = (function(exports) {
                 const ret = result;
                 return ret;
             },
+            __wbg_isArray_bcf1376d0d732d08: function(arg0) {
+                const ret = Array.isArray(arg0);
+                return ret;
+            },
             __wbg_keys_105f5c0857898f84: function(arg0) {
                 const ret = Object.keys(arg0);
                 return ret;
