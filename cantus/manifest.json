@@ -73,6 +73,12 @@
         "audio/x-midi": [
           ".mid",
           ".midi"
+        ],
+        "application/vnd.capella.capx": [
+          ".capx"
+        ],
+        "application/vnd.makemusic.notation": [
+          ".musx"
         ]
       }
     }
@@ -102,6 +108,8 @@
             "text/plain",
             "audio/midi",
             "audio/x-midi",
+            "application/vnd.capella.capx",
+            "application/vnd.makemusic.notation",
             ".musicxml",
             ".mxl",
             ".mei",
@@ -112,7 +120,9 @@
             ".abc",
             ".mid",
             ".midi",
-            ".gabc"
+            ".gabc",
+            ".capx",
+            ".musx"
           ]
         }
       ]
