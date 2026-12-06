@@ -48,7 +48,8 @@
         ],
         "application/octet-stream": [
           ".mscz",
-          ".mscx"
+          ".mscx",
+          ".mus"
         ],
         "text/x-lilypond": [
           ".ly",
@@ -78,7 +79,8 @@
           ".capx"
         ],
         "application/vnd.makemusic.notation": [
-          ".musx"
+          ".musx",
+          ".mus"
         ]
       }
     }
@@ -122,7 +124,8 @@
             ".midi",
             ".gabc",
             ".capx",
-            ".musx"
+            ".musx",
+            ".mus"
           ]
         }
       ]
